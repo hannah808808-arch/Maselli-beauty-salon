@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maselli Beauty Salon</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+    header {
+      background: url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9") center/cover no-repeat;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    header h1 {
+      font-size: 3em;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .contact {
+      text-align: center;
+      background: #222;
+      color: white;
+      padding: 40px 20px;
+    }
+    .contact h2 {
+      margin-bottom: 20px;
+    }
+    .contact p {
+      font-size: 1.2em;
+    }
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Maselli Beauty Salon</h1>
+  </header>
+
+  <section>
+    <h2>Welcome to Maselli Beauty Salon</h2>
+    <p>
+      Experience world-class beauty care in a modern, elegant environment. From professional makeup to luxury hair styling, we bring out the best version of you.
+    </p>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1595476108010-47f6a5d7c3c8" alt="Makeup tools">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="Salon interior">
+      <img src="https://images.unsplash.com/photo-1610997423427-b8680c99c902" alt="Hair styling tools">
+      <img src="https://images.unsplash.com/photo-1612831662375-295c22ec637d" alt="Beauty products">
+      <img src="https://images.unsplash.com/photo-1612634566877-d7b5a7e8a1bb" alt="Modern beauty shop">
+      <img src="https://images.unsplash.com/photo-1621605815971-55bcd7d2291f" alt="Makeup station">
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Call us at: <strong>+1 (404) 952-3549</strong></p>
+    <p>📍 South Carolina, USA</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Maselli Beauty Salon. All rights reserved.
+  </footer>
+
+</body>
+</html>
